@@ -2,11 +2,13 @@
   "name": "ts-express-zod",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/main.js",
   "scripts": {
     "start:dev": "nodemon",
     "start": "node ./dist/main",
-    "build": "tsc"
+    "build": "tsc",
+    "docker:build": "docker buildx build . -t ts-express-zod",
+    "docker:run": "docker run -d -t ts-express-zod"
   },
   "keywords": [],
   "author": "",

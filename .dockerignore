@@ -1,0 +1,9 @@
+# Exclude these huge folders
+node_modules
+dist
+.git
+
+# Exclude temporary/OS files
+*.log
+.DS_Store
+.idea
